@@ -12,6 +12,7 @@
 - **Platform Bootstrap (K8s + GitOps)** → `/platform-bootstrap-k8s`
 - **Ansible Network Roles** → `/ansible-network-roles`
 - **Observability Stack** → `/observability-stack`
+- **Netbox Network Canvas Plugin** → '/Netbox-Network-Canvas-plugin'
 
 > Tip: Each repo contains a `README` with quickstart + architecture notes. Pin them on your GitHub profile.
 
